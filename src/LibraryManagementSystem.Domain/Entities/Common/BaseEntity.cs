@@ -5,6 +5,7 @@ using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 
+
 namespace LibraryManagementSystem.Domain.Entities.Common
 {
     public abstract class BaseEntity : IValidatableEntity
