@@ -6,6 +6,7 @@ using Microsoft.EntityFrameworkCore;
 using Microsoft.Extensions.Configuration;
 using Microsoft.Extensions.DependencyInjection;
 #endregion
+
 namespace LibraryManagementSystem.Infrastructure
 {
     public static class DependencyInjection
