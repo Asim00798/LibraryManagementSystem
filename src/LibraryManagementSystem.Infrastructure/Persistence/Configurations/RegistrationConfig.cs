@@ -3,6 +3,7 @@ using LibraryManagementSystem.Domain.Entities.Security;
 using Microsoft.EntityFrameworkCore;
 using Microsoft.EntityFrameworkCore.Metadata.Builders;
 
+
 namespace LibraryManagementSystem.Infrastructure.Persistence.Configurations
 {
     public class RegistrationConfiguration : BaseEntityConfiguration<Registration>
