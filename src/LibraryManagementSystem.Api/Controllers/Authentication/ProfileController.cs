@@ -10,6 +10,7 @@ namespace LibraryManagementSystem.Api.Controllers.Authentication
     [ApiController]
     [Route("api/v1/auth/[controller]")]
     [Produces("application/json")]
+
     public class ProfileController : ControllerBase
     {
         private readonly IProfileService _profileService;

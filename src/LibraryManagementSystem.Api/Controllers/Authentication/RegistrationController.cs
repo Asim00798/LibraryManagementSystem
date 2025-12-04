@@ -13,6 +13,7 @@ namespace LibraryManagementSystem.Api.Controllers.Authentication
     [Route("api/v1/auth/[controller]")]
     [AllowAnonymous] // Public endpoint
     [Produces("application/json")]
+
     public class RegistrationController : ControllerBase
     {
         private readonly IAuthenticationService _authService;
