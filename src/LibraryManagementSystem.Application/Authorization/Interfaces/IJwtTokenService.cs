@@ -14,4 +14,5 @@ namespace LibraryManagementSystem.Application.Authorization.Interfaces
     {
         Task<AuthResponseDto> GenerateTokenAsync(User user);
     }
+
 }

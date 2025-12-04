@@ -31,6 +31,7 @@ namespace LibraryManagementSystem.Application.Authorization.Services
             User?.FindAll(ClaimTypes.Role).Select(r => r.Value) ?? Enumerable.Empty<string>();
 
         public bool IsAuthenticated => User?.Identity?.IsAuthenticated ?? false;
+
     }
 }
 

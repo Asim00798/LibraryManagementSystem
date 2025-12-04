@@ -13,4 +13,5 @@ namespace LibraryManagementSystem.Application.Authorization.Configuration
         public string Audience { get; set; } = string.Empty;
         public int DurationInMinutes { get; set; } = 60;
     }
+
 }
