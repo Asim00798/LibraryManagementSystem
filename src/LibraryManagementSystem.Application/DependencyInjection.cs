@@ -20,6 +20,7 @@ namespace LibraryManagementSystem.Application
             // -----------------------------
             // Application Services
             // -----------------------------
+
             // Admin Services
             services.AddScoped<IManageLanguagesService, ManageLanguagesService>();
             services.AddScoped<IProfileService, ProfileService>();
