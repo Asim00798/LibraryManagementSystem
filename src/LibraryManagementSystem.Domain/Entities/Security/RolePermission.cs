@@ -7,6 +7,7 @@ using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 
+
 namespace LibraryManagementSystem.Domain.Entities.Security
 {
     public class RolePermission : BaseEntity

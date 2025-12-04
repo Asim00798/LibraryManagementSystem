@@ -14,6 +14,7 @@ A professional library management system built with **ASP.NET Core**, **EF Core*
 -Automated audit logging, soft deletion, and real-time performer tracking
 -Languages management
 
+
 ## Project Structure
 
 See [docs/Architecture.md](docs/Architecture.md) for a full diagram.

@@ -15,6 +15,7 @@ builder.Services.AddSwaggerGen();
 builder.Services.AddHostServices(builder.Configuration);
 builder.Services.AddApiServices(builder.Configuration);
 var app = builder.Build();
+
 // -----------------------------
 // Seed runtime data
 // -----------------------------

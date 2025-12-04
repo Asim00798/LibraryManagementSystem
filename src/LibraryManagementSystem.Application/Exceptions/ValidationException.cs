@@ -3,6 +3,7 @@ using System.Collections.Generic;
 
 namespace LibraryManagementSystem.Application.Exceptions
 {
+
     /// <summary>
     /// Represents validation errors for requests.
     /// </summary>

@@ -3,6 +3,7 @@ using LibraryManagementSystem.Domain.Entities.Security;
 using System;
 using System.Collections.Generic;
 
+
 namespace LibraryManagement.Domain.Entities.Security
 {
     public class Permission : BaseEntity
