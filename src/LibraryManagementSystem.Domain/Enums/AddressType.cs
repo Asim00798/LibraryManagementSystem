@@ -1,4 +1,5 @@
-﻿namespace LibraryManagementSystem.Domain.Enums
+﻿
+namespace LibraryManagementSystem.Domain.Enums
 {
     public enum AddressType
     {
