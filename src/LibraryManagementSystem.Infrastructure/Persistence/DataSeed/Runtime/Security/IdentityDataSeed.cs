@@ -9,6 +9,7 @@ using Microsoft.Extensions.DependencyInjection;
 using System;
 using System.Threading.Tasks;
 
+
 namespace LibraryManagementSystem.Infrastructure.Persistence.DataSeed.Runtime.Security
 {
     public static class IdentityDataSeed
