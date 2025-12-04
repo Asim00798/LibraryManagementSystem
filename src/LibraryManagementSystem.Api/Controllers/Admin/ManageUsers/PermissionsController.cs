@@ -11,6 +11,7 @@ namespace LibraryManagementSystem.Api.Controllers.Admin.ManageUsers
     [ApiController]
     [Route("api/v1/admin/ManageUsers/[controller]")]
     [Authorize(Roles = "Admin")]
+
     public class PermissionsController : ControllerBase
     {
         private readonly IPermissionService _permissionService;

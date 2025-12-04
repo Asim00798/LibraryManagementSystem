@@ -14,7 +14,6 @@ namespace LibraryManagementSystem.Api.Controllers.Admin.ManageUsers
     public class RolesController : ControllerBase
     {
         private readonly IRoleService _roleService;
-
         public RolesController(IRoleService roleService)
         {
             _roleService = roleService;
