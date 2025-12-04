@@ -2,6 +2,7 @@
 using System;
 using System.Collections.Generic;
 
+
 namespace LibraryManagementSystem.Domain.Entities.Security
 {
     public class Role : IdentityRole<Guid>
