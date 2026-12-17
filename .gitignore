@@ -1,40 +1,69 @@
-# Build output
-bin/
-obj/
-publish/
-
-# Visual Studio
+##################################
+# Visual Studio / IDE
+##################################
 .vs/
 *.user
 *.suo
-*.cache
-*.dbmdl
+*.userosscache
+*.sln.docstates
 
-# Rider IDE
+##################################
+# Build outputs
+##################################
+bin/
+obj/
+
+##################################
+# Rider / VS Code
+##################################
 .idea/
+.vscode/
 
-# NuGet
-*.nupkg
-*.snupkg
-packages/
-
-# Logs
-*.log
-
-# VSIX extensions
-*.vsix
-
-# OS generated files
+##################################
+# OS files
+##################################
 .DS_Store
 Thumbs.db
+desktop.ini
 
-# User secrets (local development only)
+##################################
+# Logs
+##################################
+logs/
+Logs/
+*.log
+
+##################################
+# Test results
+##################################
+TestResults/
+*.trx
+
+##################################
+# NuGet
+##################################
+*.nupkg
+*.snupkg
+.nuget/
+
+##################################
+# Secrets / Config
+##################################
+appsettings.Local.json
+appsettings.Development.json
+appsettings.Test.json
+appsettings.*.Local.json
 secrets.json
 
+##################################
+# Environment files
+##################################
+.env
+.env.*
+
+##################################
 # Temporary files
+##################################
 *.tmp
 *.temp
-
-# ReSharper
-_ReSharper*/
-*.DotSettings.user
+~$*
