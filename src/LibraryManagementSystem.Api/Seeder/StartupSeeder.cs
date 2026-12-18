@@ -1,11 +1,7 @@
-﻿using LibraryManagementSystem.Infrastructure.Persistence.DataSeed;
+﻿
 using LibraryManagementSystem.Infrastructure.Persistence.DataSeed.Runtime.Security;
-using Microsoft.Extensions.DependencyInjection;
-using System;
-using System.Threading.Tasks;
 
-
-namespace LibraryManagementSystem.Host.Seeder
+namespace LibraryManagementSystem.Api.Seeder
 {
     public static class StartupSeeder
     {

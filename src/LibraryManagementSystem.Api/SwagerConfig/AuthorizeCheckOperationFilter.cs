@@ -3,7 +3,7 @@ using Microsoft.OpenApi.Models;
 using Swashbuckle.AspNetCore.SwaggerGen;
 
 
-namespace LibraryManagementSystem.Host.SwagerConfig
+namespace LibraryManagementSystem.Api.SwagerConfig
 {
     public class AuthorizeCheckOperationFilter : IOperationFilter
     {

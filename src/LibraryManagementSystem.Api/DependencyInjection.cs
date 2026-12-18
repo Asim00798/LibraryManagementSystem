@@ -1,5 +1,4 @@
-﻿#region Usings
-using LibraryManagementSystem.Application;
+﻿using LibraryManagementSystem.Application;
 using LibraryManagementSystem.Application.Authorization.Configuration;
 using LibraryManagementSystem.Application.Authorization.Interfaces;
 using LibraryManagementSystem.Application.Authorization.Services;
@@ -7,13 +6,9 @@ using LibraryManagementSystem.Domain.Entities.Security;
 using LibraryManagementSystem.Domain.Interfaces.Security;
 using LibraryManagementSystem.Infrastructure;
 using LibraryManagementSystem.Infrastructure.Persistence.Context;
-using Microsoft.AspNetCore.Authorization;
 using Microsoft.AspNetCore.Identity;
-using Microsoft.Extensions.Configuration;
-using Microsoft.Extensions.DependencyInjection;
-#endregion
 
-namespace LibraryManagementSystem.Host
+namespace LibraryManagementSystem.Api
 {
     public static class DependencyInjection
     {

@@ -1,14 +1,8 @@
-﻿using FluentValidation;
-using Microsoft.AspNetCore.Http;
-using Microsoft.AspNetCore.Mvc;
-using Microsoft.Extensions.Logging;
-using System;
-using System.Linq;
+﻿using Microsoft.AspNetCore.Mvc;
 using System.Net;
 using System.Text.Json;
-using System.Threading.Tasks;
 
-namespace LibraryManagementSystem.Host.Middlewares
+namespace LibraryManagementSystem.Api.Middlewares
 {
     public class ExceptionHandlingMiddleware
     {

@@ -1,6 +1,6 @@
 ﻿using Microsoft.OpenApi.Models;
 
-namespace LibraryManagementSystem.Host.SwagerConfig
+namespace LibraryManagementSystem.Api.SwagerConfig
 {
     public static class SwagerSettings
     {

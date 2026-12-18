@@ -1,17 +1,9 @@
-﻿#region Usings
-using LibraryManagementSystem.Host.SwagerConfig;
+﻿using LibraryManagementSystem.Api.SwagerConfig;
 using Microsoft.AspNetCore.Authentication.JwtBearer;
 using Microsoft.AspNetCore.Authorization;
-using Microsoft.Extensions.Configuration;
-using Microsoft.Extensions.DependencyInjection;
-using Microsoft.OpenApi.Models;
-using Swashbuckle.AspNetCore.SwaggerGen;
-using System.Collections.Generic;
-using System.Linq;
 using System.Text;
-#endregion
 
-namespace LibraryManagementSystem.Host.Extensions
+namespace LibraryManagementSystem.Api.Extensions
 {
     public static class ApiServiceExtensions
     {

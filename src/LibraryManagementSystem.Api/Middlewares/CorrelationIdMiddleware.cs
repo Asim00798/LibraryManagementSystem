@@ -1,9 +1,5 @@
-﻿using Microsoft.AspNetCore.Http;
-using System;
-using System.Threading.Tasks;
-
-
-namespace LibraryManagementSystem.Host.Middlewares
+﻿
+namespace LibraryManagementSystem.Api.Middlewares
 {
     public class CorrelationIdMiddleware
     {
