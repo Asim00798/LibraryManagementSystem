@@ -1,54 +1,80 @@
-﻿# Library Management System
+# Library Management System
 
-A professional library management system built with **ASP.NET Core**, **EF Core**, and a **layered Clean Architecture**.
+A professional library management system built with **ASP.NET Core**, **Entity Framework Core**, and a layered **Clean Architecture**.
 
-## Current Features
+It manages books, users, staff, memberships, borrowings, and payments across multiple library branches.
 
--JWT-based login and authorization
--Role-based and permission-based authorization
--User registration and management
--Book, author, and borrowing management
--Reservation management
--Subscription management
--Offline payment and membership handling
--Automated audit logging, soft deletion, and real-time performer tracking
--Languages management
+---
 
+## Contents
 
-## Project Structure
+- [Features](#features)
+- [Architecture](#architecture)
+- [ERD](#erd)
+- [Technology Stack](#technology-stack)
+- [Getting Started](#getting-started)
+- [Documentation](#documentation)
+- [License](#license)
 
-See [docs/Architecture.md](docs/Architecture.md) for a full diagram.
+---
+
+## Features
+
+The full feature list is in [docs/Features.md](docs/Features.md).
+
+---
+
+## Architecture
+
+The system is organized into four layers. Dependencies point inward toward the Domain, which has no dependencies on other projects.
+
+| Layer | Responsibility |
+|---|---|
+| **API** | HTTP endpoints, controllers, routing, and dependency injection wiring |
+| **Application** | Business logic, services, DTOs, authentication, authorization, and mappings |
+| **Domain** | Core entities, enums, and interfaces |
+| **Infrastructure** | Persistence with EF Core, repositories, Unit of Work, and data seeding |
+
+For a full diagram, see [docs/Architecture.md](docs/Architecture.md).
+
+---
+## ERD
+
+See full entity relatioship diagram [docs/ERD.md](docs/ERD.md).
+
+---
 
 ## Technology Stack
 
-- **ASP.NET Core 8** (Web API)  
-- **Entity Framework Core**  
-- **SQL Server**  
-- **Identity + JWT Authentication**  
-- **Swagger / OpenAPI**  
+| Area | Technology |
+|---|---|
+| Web API | ASP.NET Core 8 |
+| Data access | Entity Framework Core |
+| Database | SQL Server |
+| Authentication | ASP.NET Core Identity with JWT |
+| API documentation | Swagger / OpenAPI |
 
-## Contributing
+---
 
-Contributions are welcome! 🎉
-Please fork this repository and submit a pull request with clear commit messages.
+## Getting Started
 
+Setup steps, including cloning, applying the database migration, configuring the connection string, and running the API, are in [docs/Instructions.md](docs/Instructions.md).
 
-## Summary:
+Once the API is running, it is available at `https://localhost:5001/api/v1`.
 
-Permission: Free to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the software.
+---
 
-Condition: Include the copyright notice and this permission notice in all copies or substantial portions of the software.
+## Documentation
 
-Warranty: Provided "as is", without any warranty. The authors are not liable for any claims or damages.
+Project documentation is in the [`docs/`](docs/) folder:
+
+| Document | Purpose |
+|---|---|
+| [Architecture](docs/Architecture.md) | System layers, dependencies, and diagram |
+| [Instructions](docs/Instructions.md) | Setup, configuration, and first run |
+
+---
 
 ## License
 
-This project is licensed under the **MIT License** – see the [LICENSE](LICENSE) file for details.  
-
-**Summary:**
-
-- **Permission**: Free to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the software.  
-- **Condition**: Include the copyright notice and this permission notice in all copies or substantial portions of the software.  
-- **Warranty**: Provided "as is", without any warranty. The authors are not liable for any claims or damages.  
-
-For more information, see the full text of the [MIT License](https://opensource.org/licenses/MIT).
+This project is licensed under the **MIT License**. See the [LICENSE](LICENSE) file for details.
