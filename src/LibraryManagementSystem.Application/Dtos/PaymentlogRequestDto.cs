@@ -1,4 +1,5 @@
-﻿using LibraryManagementSystem.Domain.Enums;
+﻿using LibraryManagementSystem.Domain.Payment;
+using LibraryManagementSystem.Domain.Shared.Enums;
 
 namespace LibraryManagementSystem.Application.Dtos
 {

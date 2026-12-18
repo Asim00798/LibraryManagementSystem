@@ -1,5 +1,5 @@
 ﻿using LibraryManagementSystem.Application.Security.Dtos;
-using LibraryManagementSystem.Domain.Enums;
+using LibraryManagementSystem.Domain.Circulation.Memberships;
 
 namespace LibraryManagementSystem.Application.Dtos
 {

@@ -1,14 +1,12 @@
-﻿#region Usings
-using LibraryManagement.Domain.Interfaces;
-using LibraryManagementSystem.Application.Features.Interfaces;
+﻿using LibraryManagementSystem.Application.Features.Interfaces;
 using LibraryManagementSystem.Application.Dtos;
-using LibraryManagementSystem.Domain.Entities;
 using LibraryManagementSystem.Domain.Entities.Security;
-using LibraryManagementSystem.Domain.Enums;
-using LibraryManagementSystem.Domain.Interfaces;
-using System;
-using System.Threading.Tasks;
-#endregion
+using LibraryManagementSystem.Domain.Facilities;
+using LibraryManagementSystem.Domain.Shared.Abstractions;
+using LibraryManagementSystem.Domain.Payment;
+using LibraryManagementSystem.Domain.Circulation.Memberships;
+using LibraryManagementSystem.Domain.Circulation.Subscriptions;
+
 namespace LibraryManagementSystem.Application.Features.Services
 {
     public class SubscriptionService : ISubscriptionService

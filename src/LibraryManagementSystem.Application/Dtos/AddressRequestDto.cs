@@ -1,4 +1,4 @@
-﻿using LibraryManagementSystem.Domain.Enums;
+﻿using LibraryManagementSystem.Domain.Shared.Enums;
 
 namespace LibraryManagementSystem.Application.Dtos
 {

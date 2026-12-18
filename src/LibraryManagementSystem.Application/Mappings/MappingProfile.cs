@@ -1,8 +1,9 @@
 ﻿using AutoMapper;
 using LibraryManagementSystem.Application.Dtos;
 using LibraryManagementSystem.Application.Security.Dtos;
-using LibraryManagementSystem.Domain.Entities;
 using LibraryManagementSystem.Domain.Entities.Security;
+using LibraryManagementSystem.Domain.People;
+using LibraryManagementSystem.Domain.Shared.Entities;
 
 
 namespace LibraryManagementSystem.Application.Mappings

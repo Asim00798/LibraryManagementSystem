@@ -1,8 +1,9 @@
-﻿using LibraryManagement.Domain.Interfaces;
-using LibraryManagementSystem.Application.Features.Interfaces;
-using LibraryManagementSystem.Domain.Entities;
+﻿using LibraryManagementSystem.Application.Features.Interfaces;
+using LibraryManagementSystem.Domain.Catalog.Books;
+using LibraryManagementSystem.Domain.Circulation.Reservations;
 using LibraryManagementSystem.Domain.Entities.Security;
-using LibraryManagementSystem.Domain.Enums;
+using LibraryManagementSystem.Domain.Facilities;
+using LibraryManagementSystem.Domain.Shared.Abstractions;
 
 namespace LibraryManagementSystem.Application.Features.Services
 {

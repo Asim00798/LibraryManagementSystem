@@ -1,4 +1,4 @@
-﻿using LibraryManagementSystem.Domain.Entities;
+﻿using LibraryManagementSystem.Domain.Circulation.Borrowings;
 
 namespace LibraryManagementSystem.Application.Features.Interfaces
 {

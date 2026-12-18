@@ -1,6 +1,4 @@
-﻿#region Usings
-using AutoMapper;
-using LibraryManagement.Domain.Interfaces;
+﻿using AutoMapper;
 using LibraryManagementSystem.Application.Features.Interfaces;
 using LibraryManagementSystem.Application.Features.Services;
 using LibraryManagementSystem.Application.Security.Authentication;
@@ -8,12 +6,10 @@ using LibraryManagementSystem.Application.Security.Authorization.Configuration;
 using LibraryManagementSystem.Application.Security.Authorization.Interfaces;
 using LibraryManagementSystem.Application.Security.Authorization.Services;
 using Microsoft.AspNetCore.Authorization;
-using Microsoft.AspNetCore.Identity;
-using Microsoft.EntityFrameworkCore;
 using Microsoft.Extensions.Configuration;
 using Microsoft.Extensions.DependencyInjection;
 using System.Reflection;
-#endregion
+
 namespace LibraryManagementSystem.Application
 {
     public static class DependencyInjection

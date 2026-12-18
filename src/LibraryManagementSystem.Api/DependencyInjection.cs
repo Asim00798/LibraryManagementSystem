@@ -3,7 +3,7 @@ using LibraryManagementSystem.Application.Security.Authorization.Configuration;
 using LibraryManagementSystem.Application.Security.Authorization.Interfaces;
 using LibraryManagementSystem.Application.Security.Authorization.Services;
 using LibraryManagementSystem.Domain.Entities.Security;
-using LibraryManagementSystem.Domain.Interfaces;
+using LibraryManagementSystem.Domain.Shared.Abstractions;
 using LibraryManagementSystem.Infrastructure;
 using LibraryManagementSystem.Infrastructure.Persistence.Context;
 using Microsoft.AspNetCore.Identity;

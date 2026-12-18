@@ -1,4 +1,4 @@
-﻿using LibraryManagementSystem.Domain.Interfaces;
+﻿using LibraryManagementSystem.Domain.Shared.Abstractions;
 using Microsoft.AspNetCore.Http;
 using System.Security.Claims;
 

@@ -1,9 +1,10 @@
 ﻿using LibraryManagementSystem.Application.Dtos;
 using LibraryManagementSystem.Application.Security.Authorization.Interfaces;
 using LibraryManagementSystem.Application.Security.Dtos;
-using LibraryManagementSystem.Domain.Entities;
 using LibraryManagementSystem.Domain.Entities.Security;
-using LibraryManagementSystem.Domain.Interfaces;
+using LibraryManagementSystem.Domain.People;
+using LibraryManagementSystem.Domain.Shared.Abstractions;
+using LibraryManagementSystem.Domain.Shared.Entities;
 using Microsoft.AspNetCore.Identity;
 
 namespace LibraryManagementSystem.Application.Security.Authorization.Services

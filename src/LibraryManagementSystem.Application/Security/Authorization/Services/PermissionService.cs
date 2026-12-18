@@ -1,6 +1,6 @@
-﻿using LibraryManagement.Domain.Interfaces;
-using LibraryManagementSystem.Application.Security.Authorization.Interfaces;
+﻿using LibraryManagementSystem.Application.Security.Authorization.Interfaces;
 using LibraryManagementSystem.Domain.Entities.Security;
+using LibraryManagementSystem.Domain.Shared.Abstractions;
 using Microsoft.EntityFrameworkCore;
 
 namespace LibraryManagementSystem.Application.Security.Authorization.Services
