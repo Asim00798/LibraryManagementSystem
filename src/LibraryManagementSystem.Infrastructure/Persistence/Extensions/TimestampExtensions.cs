@@ -1,5 +1,5 @@
 ﻿#region Usings
-using LibraryManagementSystem.Domain.Entities.Common;
+using LibraryManagementSystem.Domain.Shared.Abstractions;
 using Microsoft.EntityFrameworkCore;
 using System;
 using System.Collections.Generic;

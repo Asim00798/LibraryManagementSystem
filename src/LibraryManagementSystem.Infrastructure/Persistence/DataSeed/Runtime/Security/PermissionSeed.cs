@@ -1,6 +1,6 @@
 ﻿using LibraryManagement.Domain.Entities.Security;
-using LibraryManagement.Domain.Interfaces;
 using LibraryManagementSystem.Domain.Entities.Security;
+using LibraryManagementSystem.Domain.Shared.Abstractions;
 using Microsoft.Extensions.DependencyInjection;
 using System;
 using System.Threading.Tasks;

@@ -1,11 +1,9 @@
-﻿#region Usings
-using LibraryManagement.Domain.Interfaces;
+﻿using LibraryManagementSystem.Domain.Shared.Abstractions;
 using LibraryManagementSystem.Infrastructure.Persistence.Context;
 using LibraryManagementSystem.Infrastructure.Persistence.Repositories;
 using Microsoft.EntityFrameworkCore;
 using Microsoft.Extensions.Configuration;
 using Microsoft.Extensions.DependencyInjection;
-#endregion
 
 namespace LibraryManagementSystem.Infrastructure
 {

@@ -1,10 +1,10 @@
 ﻿using LibraryManagementSystem.Domain.Entities.Security;
-using LibraryManagement.Domain.Interfaces;
 using Microsoft.AspNetCore.Identity;
 using Microsoft.Extensions.DependencyInjection;
 using System;
 using System.Linq;
 using System.Threading.Tasks;
+using LibraryManagementSystem.Domain.Shared.Abstractions;
 
 namespace LibraryManagementSystem.Infrastructure.Persistence.DataSeed.Runtime.Security
 {

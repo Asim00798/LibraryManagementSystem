@@ -1,5 +1,5 @@
 ﻿using Microsoft.EntityFrameworkCore;
-using LibraryManagementSystem.Domain.Entities.Common;
+using LibraryManagementSystem.Domain.Shared.Abstractions;
 namespace LibraryManagementSystem.Infrastructure.Persistence.Extensions
 {
     public static class ValidationExtensions

@@ -1,9 +1,5 @@
 ﻿using LibraryManagement.Infrastructure.Persistence.Extensions;
-using LibraryManagementSystem.Domain.Entities.Common;
-using LibraryManagementSystem.Infrastructure.Persistence.Extensions;
 using Microsoft.EntityFrameworkCore;
-using System;
-
 
 namespace LibraryManagementSystem.Infrastructure.Persistence.Extensions
 {

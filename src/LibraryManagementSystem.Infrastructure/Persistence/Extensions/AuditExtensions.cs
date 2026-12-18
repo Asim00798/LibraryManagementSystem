@@ -1,6 +1,6 @@
 ﻿#region Usings
-using LibraryManagementSystem.Domain.Entities;
 using LibraryManagementSystem.Domain.Enums.LibraryManagement.Domain.Enums;
+using LibraryManagementSystem.Domain.Shared.Entities;
 using Microsoft.EntityFrameworkCore;
 using Microsoft.EntityFrameworkCore.ChangeTracking;
 using System.Text.Json;

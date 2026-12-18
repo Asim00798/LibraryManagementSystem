@@ -1,6 +1,5 @@
 ﻿#region Usings
 using LibraryManagement.Domain.Entities.Security;
-using LibraryManagementSystem.Domain.Entities;
 using LibraryManagementSystem.Domain.Entities.Security;
 using LibraryManagementSystem.Infrastructure.Persistence.Extensions;
 using Microsoft.AspNetCore.Identity;
@@ -12,7 +11,18 @@ using System.Reflection;
 using System.Reflection.Emit;
 using Microsoft.EntityFrameworkCore.Design;
 using LibraryManagementSystem.Infrastructure.Persistence.DataSeed.Migration;
-using LibraryManagementSystem.Domain.Interfaces;
+using LibraryManagementSystem.Domain.Catalog.Authors;
+using LibraryManagementSystem.Domain.Catalog.Books;
+using LibraryManagementSystem.Domain.People;
+using LibraryManagementSystem.Domain.Facilities;
+using LibraryManagementSystem.Domain.Shared.Entities;
+using LibraryManagementSystem.Domain.Shared.Abstractions;
+using LibraryManagementSystem.Domain.Payment;
+using LibraryManagementSystem.Domain.Notifications;
+using LibraryManagementSystem.Domain.Circulation.Borrowings;
+using LibraryManagementSystem.Domain.Circulation.Memberships;
+using LibraryManagementSystem.Domain.Circulation.Reservations;
+using LibraryManagementSystem.Domain.Circulation.Subscriptions;
 #endregion
 
 namespace LibraryManagementSystem.Infrastructure.Persistence.Context

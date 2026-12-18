@@ -1,12 +1,5 @@
-﻿using LibraryManagement.Domain.Interfaces;
-using LibraryManagementSystem.Domain.Entities;
-using LibraryManagementSystem.Domain.Entities.Common;
-using LibraryManagementSystem.Domain.Interfaces;
+﻿using LibraryManagementSystem.Domain.Catalog.Books;
 using Microsoft.EntityFrameworkCore;
-using Microsoft.Extensions.DependencyInjection;
-using System;
-using System.Linq;
-using System.Threading.Tasks;
 
 namespace LibraryManagementSystem.Infrastructure.Persistence.DataSeed.Migration
 {

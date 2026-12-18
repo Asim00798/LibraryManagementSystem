@@ -1,5 +1,5 @@
 ﻿#region Usings
-using LibraryManagement.Domain.Interfaces;
+using LibraryManagementSystem.Domain.Shared.Abstractions;
 using LibraryManagementSystem.Infrastructure.Persistence.Context;
 using Microsoft.EntityFrameworkCore;
 using System;

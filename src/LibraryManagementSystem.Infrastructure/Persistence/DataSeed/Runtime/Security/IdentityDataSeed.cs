@@ -1,9 +1,9 @@
 ﻿using LibraryManagement.Domain.Entities;
-using LibraryManagement.Domain.Interfaces;
 using LibraryManagement.Infrastructure.Persistence;
 using LibraryManagementSystem.Domain.Entities;
 using LibraryManagementSystem.Domain.Entities.Security;
-using LibraryManagementSystem.Domain.Enums;
+using LibraryManagementSystem.Domain.People;
+using LibraryManagementSystem.Domain.Shared.Abstractions;
 using Microsoft.AspNetCore.Identity;
 using Microsoft.Extensions.DependencyInjection;
 using System;
