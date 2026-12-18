@@ -1,9 +1,9 @@
 ﻿using LibraryManagementSystem.Application;
-using LibraryManagementSystem.Application.Authorization.Configuration;
-using LibraryManagementSystem.Application.Authorization.Interfaces;
-using LibraryManagementSystem.Application.Authorization.Services;
+using LibraryManagementSystem.Application.Security.Authorization.Configuration;
+using LibraryManagementSystem.Application.Security.Authorization.Interfaces;
+using LibraryManagementSystem.Application.Security.Authorization.Services;
 using LibraryManagementSystem.Domain.Entities.Security;
-using LibraryManagementSystem.Domain.Interfaces.Security;
+using LibraryManagementSystem.Domain.Interfaces;
 using LibraryManagementSystem.Infrastructure;
 using LibraryManagementSystem.Infrastructure.Persistence.Context;
 using Microsoft.AspNetCore.Identity;

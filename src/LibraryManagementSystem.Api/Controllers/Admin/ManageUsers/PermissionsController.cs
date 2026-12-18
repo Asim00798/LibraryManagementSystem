@@ -1,5 +1,5 @@
-﻿using LibraryManagementSystem.Application.DTOs.Security;
-using LibraryManagementSystem.Application.Features.Interfaces;
+﻿using LibraryManagementSystem.Application.Security.Authorization.Interfaces;
+using LibraryManagementSystem.Application.Security.Dtos;
 using LibraryManagementSystem.Domain.Entities.Security;
 using Microsoft.AspNetCore.Authorization;
 using Microsoft.AspNetCore.Mvc;

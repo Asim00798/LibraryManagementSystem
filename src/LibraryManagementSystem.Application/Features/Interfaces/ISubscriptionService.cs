@@ -1,7 +1,4 @@
-﻿using LibraryManagementSystem.Application.DTOs;
-using LibraryManagementSystem.Application.DTOs.Request;
-using System.Collections.Generic;
-using System.Threading.Tasks;
+﻿using LibraryManagementSystem.Application.Dtos;
 
 namespace LibraryManagementSystem.Application.Features.Interfaces
 {

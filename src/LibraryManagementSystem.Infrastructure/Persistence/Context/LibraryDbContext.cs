@@ -2,7 +2,6 @@
 using LibraryManagement.Domain.Entities.Security;
 using LibraryManagementSystem.Domain.Entities;
 using LibraryManagementSystem.Domain.Entities.Security;
-using LibraryManagementSystem.Domain.Interfaces.Security;
 using LibraryManagementSystem.Infrastructure.Persistence.Extensions;
 using Microsoft.AspNetCore.Identity;
 using Microsoft.AspNetCore.Identity.EntityFrameworkCore;
@@ -13,6 +12,7 @@ using System.Reflection;
 using System.Reflection.Emit;
 using Microsoft.EntityFrameworkCore.Design;
 using LibraryManagementSystem.Infrastructure.Persistence.DataSeed.Migration;
+using LibraryManagementSystem.Domain.Interfaces;
 #endregion
 
 namespace LibraryManagementSystem.Infrastructure.Persistence.Context

@@ -1,5 +1,5 @@
-﻿using LibraryManagementSystem.Application.DTOs.Request;
-using LibraryManagementSystem.Application.Features.Interfaces;
+﻿using LibraryManagementSystem.Application.Features.Interfaces;
+using LibraryManagementSystem.Application.Dtos;
 using LibraryManagementSystem.Domain.Entities;
 using Microsoft.AspNetCore.Http;
 using Microsoft.AspNetCore.Mvc;

@@ -1,10 +1,7 @@
-﻿using LibraryManagementSystem.Application.DTOs.Request;
-using LibraryManagementSystem.Application.DTOs.Security;
-using LibraryManagementSystem.Application.Features.Interfaces;
+﻿using LibraryManagementSystem.Application.Security.Authentication;
+using LibraryManagementSystem.Application.Security.Dtos;
 using Microsoft.AspNetCore.Authorization;
 using Microsoft.AspNetCore.Mvc;
-using System;
-using System.Threading.Tasks;
 
 namespace LibraryManagementSystem.Api.Controllers.Authentication
 {

@@ -1,6 +1,6 @@
 ﻿using AutoMapper;
-using LibraryManagementSystem.Application.DTOs.Request;
-using LibraryManagementSystem.Application.DTOs.Security;
+using LibraryManagementSystem.Application.Dtos;
+using LibraryManagementSystem.Application.Security.Dtos;
 using LibraryManagementSystem.Domain.Entities;
 using LibraryManagementSystem.Domain.Entities.Security;
 
