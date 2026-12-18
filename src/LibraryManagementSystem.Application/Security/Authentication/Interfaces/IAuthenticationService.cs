@@ -1,6 +1,6 @@
 ﻿using LibraryManagementSystem.Application.Security.Dtos;
 
-namespace LibraryManagementSystem.Application.Security.Authentication
+namespace LibraryManagementSystem.Application.Security.Authentication.Interfaces
 {
     public interface IAuthenticationService
     {

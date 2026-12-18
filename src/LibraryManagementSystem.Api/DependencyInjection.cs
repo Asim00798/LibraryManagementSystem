@@ -1,6 +1,7 @@
 ﻿using LibraryManagementSystem.Application;
-using LibraryManagementSystem.Application.Security.Authorization.Configuration;
-using LibraryManagementSystem.Application.Security.Authorization.Interfaces;
+using LibraryManagementSystem.Application.Security.Authentication.Configuration;
+using LibraryManagementSystem.Application.Security.Authentication.Interfaces;
+using LibraryManagementSystem.Application.Security.Authentication.Services;
 using LibraryManagementSystem.Application.Security.Authorization.Services;
 using LibraryManagementSystem.Domain.Entities.Security;
 using LibraryManagementSystem.Domain.Shared.Abstractions;

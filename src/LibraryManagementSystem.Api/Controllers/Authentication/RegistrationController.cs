@@ -1,4 +1,4 @@
-﻿using LibraryManagementSystem.Application.Security.Authentication;
+﻿using LibraryManagementSystem.Application.Security.Authentication.Interfaces;
 using LibraryManagementSystem.Application.Security.Dtos;
 using Microsoft.AspNetCore.Authorization;
 using Microsoft.AspNetCore.Mvc;

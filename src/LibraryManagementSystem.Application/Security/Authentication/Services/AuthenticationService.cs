@@ -1,6 +1,5 @@
 ﻿using LibraryManagementSystem.Application.Dtos;
-using LibraryManagementSystem.Application.Security.Authentication;
-using LibraryManagementSystem.Application.Security.Authorization.Interfaces;
+using LibraryManagementSystem.Application.Security.Authentication.Interfaces;
 using LibraryManagementSystem.Application.Security.Dtos;
 using LibraryManagementSystem.Domain.Entities.Security;
 using LibraryManagementSystem.Domain.People;
@@ -9,7 +8,7 @@ using LibraryManagementSystem.Domain.Shared.Entities;
 using Microsoft.AspNetCore.Identity;
 using System.IdentityModel.Tokens.Jwt;
 
-namespace LibraryManagementSystem.Application.Security.Authorization.Services
+namespace LibraryManagementSystem.Application.Security.Authentication.Services
 {
     public class AuthenticationService : IAuthenticationService
     {

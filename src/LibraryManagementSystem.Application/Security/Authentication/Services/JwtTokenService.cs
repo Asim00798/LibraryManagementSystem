@@ -1,4 +1,5 @@
-﻿using LibraryManagementSystem.Application.Security.Authorization.Configuration;
+﻿using LibraryManagementSystem.Application.Security.Authentication.Configuration;
+using LibraryManagementSystem.Application.Security.Authentication.Interfaces;
 using LibraryManagementSystem.Application.Security.Authorization.Interfaces;
 using LibraryManagementSystem.Application.Security.Dtos;
 using LibraryManagementSystem.Domain.Entities.Security;
@@ -10,7 +11,7 @@ using System.Security.Claims;
 using System.Text;
 
 
-namespace LibraryManagementSystem.Application.Security.Authorization.Services
+namespace LibraryManagementSystem.Application.Security.Authentication.Services
 {
     public class JwtTokenService : IJwtTokenService
     {
